@@ -11,7 +11,6 @@ fun main(){
 
     val appComponent : AppComponent = DaggerAppComponent.create()
 
-
     // retrive the car instance
     val car:Car = appComponent.getCar()
 
