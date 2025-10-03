@@ -20,10 +20,5 @@ object AppModule {
     }
 
 
-    @Provides
-    @Singleton
-    fun provideCar(engine: Engine) : Car {
-        return Car(engine)
-    }
 
 }

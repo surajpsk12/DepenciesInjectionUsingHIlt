@@ -12,10 +12,15 @@ fun main(){
     val appComponent : AppComponent = DaggerAppComponent.create()
 
     // retrive the car instance
-    val car:Car = appComponent.getCar()
+
+    val car = Car()
+
+    // inject depenecies into cars field
+    appComponent.inject(car)
+
 
     //use the car
-    println(car.drive())
+    car.drive()
 
 
 
